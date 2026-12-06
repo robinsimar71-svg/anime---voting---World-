@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anime Voting World</title>
+<style>
+body {
+  background: #101020;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  margin: 0;
+}
+header {
+  background: #7138d9;
+  padding: 25px;
+}
+.card {
+  background: #252540;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+}
+button {
+  background: #7138d9;
+  color: white;
+  border: none;
+  padding: 13px;
+  margin: 5px;
+  border-radius: 8px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>⚡ Anime Voting World ⚡</h1>
+<p>Vote Your Favourite Anime Hero!</p>
+</header>
+
+<div class="card">
+<h2>Naruto VS Luffy</h2>
+<button onclick="vote('Naruto')">Vote Naruto</button>
+<button onclick="vote('Luffy')">Vote Luffy</button>
+<p id="result">Votes: 0 - 0</p>
+</div>
+
+<div class="card">
+<h2>Gojo VS Sukuna</h2>
+<button onclick="vote2('Gojo')">Vote Gojo</button>
+<button onclick="vote2('Sukuna')">Vote Sukuna</button>
+<p id="result2">Votes: 0 - 0</p>
+</div>
+
+<script>
+let n=0,l=0,g=0,s=0;
+
+function vote(name) {
+if(name==="Naruto") n++;
+else l++;
+document.getElementById("result").innerText =
+"Naruto: "+n+" | Luffy: "+l;
+}
+
+function vote2(name) {
+if(name==="Gojo") g++;
+else s++;
+document.getElementById("result2").innerText =
+"Gojo: "+g+" | Sukuna: "+s;
+}
+</script>
+
+</body>
+</html>
